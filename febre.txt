@@ -1,0 +1,9 @@
+using System;
+
+class Program {
+    static void Main() {
+        double temperatura = double.Parse(Console.ReadLine());
+        bool comFebre = temperatura >= 37.3;
+        Console.WriteLine($"Você está com febre? {comFebre.ToString().ToLower()}");
+    }
+}

@@ -1,0 +1,22 @@
+using System;
+
+class Program {
+    static void Main() {
+        double diam1 = double.Parse(Console.ReadLine());
+        double altura1 = double.Parse(Console.ReadLine());
+        double diam2 = double.Parse(Console.ReadLine());
+        double altura2 = double.Parse(Console.ReadLine());
+
+        double raio1 = diam1 / 2;
+        double raio2 = diam2 / 2;
+
+        double vol1 = Math.PI * Math.Pow(raio1, 2) * altura1;
+        double vol2 = Math.PI * Math.Pow(raio2, 2) * altura2;
+
+        bool podeTransferir = vol1 <= vol2;
+
+        Console.WriteLine($"O primeiro cilindro tem volume de {vol1}");
+        Console.WriteLine($"O segundo cilindro tem volume de {vol2}");
+        Console.WriteLine($"É possível transferir o primeiro para o segundo? {podeTransferir.ToString().ToLower()}");
+    }
+}

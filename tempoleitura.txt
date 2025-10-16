@@ -1,0 +1,14 @@
+using System;
+
+class Program {
+    static void Main() {
+        string nomeLivro = Console.ReadLine();
+        int totalPaginas = int.Parse(Console.ReadLine());
+        double tempoPorPagina = double.Parse(Console.ReadLine());
+
+        double totalSegundos = totalPaginas * tempoPorPagina;
+        double horas = totalSegundos / 3600;
+
+        Console.WriteLine($"Você lerá {nomeLivro} em {horas:F2} horas.");
+    }
+}

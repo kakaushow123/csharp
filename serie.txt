@@ -1,0 +1,9 @@
+using System;
+
+class Program {
+    static void Main() {
+        string resposta = Console.ReadLine();
+        bool correta = resposta.Trim().Equals("Chandler", StringComparison.OrdinalIgnoreCase);
+        Console.WriteLine($"Resposta correta: {correta.ToString().ToLower()}");
+    }
+}

@@ -1,0 +1,14 @@
+using System;
+
+class Program {
+    static void Main() {
+        double altura = double.Parse(Console.ReadLine());
+        double peso = double.Parse(Console.ReadLine());
+
+        double imc = peso / (altura * altura);
+        bool acimaDoPeso = imc > 25;
+
+        Console.WriteLine($"Seu IMC é {imc}");
+        Console.WriteLine($"Está acima do peso ideal? {acimaDoPeso.ToString().ToLower()}");
+    }
+}

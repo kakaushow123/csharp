@@ -1,0 +1,32 @@
+using System;
+
+class Exercicio06
+{
+    static void Main()
+    {
+        Console.Write("Capacidade do tanque (L): ");
+        int capacidade = int.Parse(Console.ReadLine());
+
+        Console.Write("Consumo (km/L): ");
+        int consumo = int.Parse(Console.ReadLine());
+
+        Console.Write("Distância da viagem (km): ");
+        int distancia = int.Parse(Console.ReadLine());
+
+        int paradas = CalcularParadas(capacidade, consumo, distancia);
+        Console.WriteLine($"Você precisará fazer {paradas} paradas para abastecer.");
+    }
+
+    static int CalcularParadas(int capacidade, int consumo, int distancia)
+    {
+        int autonomia = capacidade * consumo;
+        int paradas = distancia / autonomia;
+
+        if (distancia % autonomia == 0)
+            paradas++;
+        else
+            paradas++;
+
+        return paradas;
+    }
+}

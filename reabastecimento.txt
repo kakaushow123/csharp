@@ -1,0 +1,11 @@
+using System;
+
+class Program {
+    static void Main() {
+        double capacidade = double.Parse(Console.ReadLine());
+        double combustivelAtual = double.Parse(Console.ReadLine());
+
+        bool precisaReabastecer = combustivelAtual <= capacidade / 4;
+        Console.WriteLine($"Carro precisa ser reabastecido? {precisaReabastecer.ToString().ToLower()}");
+    }
+}

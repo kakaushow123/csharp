@@ -1,0 +1,20 @@
+using System;
+
+class Exercicio07
+{
+    const double PRECO = 13.50;
+
+    static void Main()
+    {
+        Console.Write("Quantidade de açaís: ");
+        int qtd = int.Parse(Console.ReadLine());
+
+        double total = CalcularTotal(qtd);
+        Console.WriteLine($"Total à pagar é R$ {total}");
+    }
+
+    static double CalcularTotal(int quantidade)
+    {
+        return quantidade * PRECO;
+    }
+}

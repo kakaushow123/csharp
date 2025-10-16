@@ -1,0 +1,17 @@
+using System;
+
+class Program {
+    static void Main() {
+        double base1 = double.Parse(Console.ReadLine());
+        double altura1 = double.Parse(Console.ReadLine());
+        double base2 = double.Parse(Console.ReadLine());
+        double altura2 = double.Parse(Console.ReadLine());
+
+        double area1 = base1 * altura1;
+        double area2 = base2 * altura2;
+
+        Console.WriteLine($"O primeiro retângulo possui área {area1}.");
+        Console.WriteLine($"O segundo retângulo possui área {area2}.");
+        Console.WriteLine($"Eles são iguais? {(area1 == area2).ToString().ToLower()}");
+    }
+}

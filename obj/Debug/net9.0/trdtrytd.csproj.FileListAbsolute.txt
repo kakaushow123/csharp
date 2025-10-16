@@ -1,0 +1,14 @@
+C:\Users\ra52748689836\Desktop\trdtrytd\bin\Debug\net9.0\trdtrytd.exe
+C:\Users\ra52748689836\Desktop\trdtrytd\bin\Debug\net9.0\trdtrytd.deps.json
+C:\Users\ra52748689836\Desktop\trdtrytd\bin\Debug\net9.0\trdtrytd.runtimeconfig.json
+C:\Users\ra52748689836\Desktop\trdtrytd\bin\Debug\net9.0\trdtrytd.dll
+C:\Users\ra52748689836\Desktop\trdtrytd\bin\Debug\net9.0\trdtrytd.pdb
+C:\Users\ra52748689836\Desktop\trdtrytd\obj\Debug\net9.0\trdtrytd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ra52748689836\Desktop\trdtrytd\obj\Debug\net9.0\trdtrytd.AssemblyInfoInputs.cache
+C:\Users\ra52748689836\Desktop\trdtrytd\obj\Debug\net9.0\trdtrytd.AssemblyInfo.cs
+C:\Users\ra52748689836\Desktop\trdtrytd\obj\Debug\net9.0\trdtrytd.csproj.CoreCompileInputs.cache
+C:\Users\ra52748689836\Desktop\trdtrytd\obj\Debug\net9.0\trdtrytd.dll
+C:\Users\ra52748689836\Desktop\trdtrytd\obj\Debug\net9.0\refint\trdtrytd.dll
+C:\Users\ra52748689836\Desktop\trdtrytd\obj\Debug\net9.0\trdtrytd.pdb
+C:\Users\ra52748689836\Desktop\trdtrytd\obj\Debug\net9.0\trdtrytd.genruntimeconfig.cache
+C:\Users\ra52748689836\Desktop\trdtrytd\obj\Debug\net9.0\ref\trdtrytd.dll

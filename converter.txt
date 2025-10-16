@@ -1,0 +1,20 @@
+using System;
+
+class Exercicio04
+{
+    const double COTACAO = 5.16;
+
+    static void Main()
+    {
+        Console.Write("Digite o valor em reais: ");
+        double reais = double.Parse(Console.ReadLine());
+
+        double dolares = ConverterReaisParaDolar(reais);
+        Console.WriteLine(dolares);
+    }
+
+    static double ConverterReaisParaDolar(double reais)
+    {
+        return reais / COTACAO;
+    }
+}

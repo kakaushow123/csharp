@@ -1,0 +1,21 @@
+using System;
+
+class Exercicio05
+{
+    static void Main()
+    {
+        Console.Write("Digite o valor total da compra: ");
+        double total = double.Parse(Console.ReadLine());
+
+        Console.Write("Digite a quantidade de parcelas: ");
+        int parcelas = int.Parse(Console.ReadLine());
+
+        double valorParcela = CalcularParcela(total, parcelas);
+        Console.WriteLine($"Sua compra de R$ {total} em {parcelas}x de R$ {valorParcela} foi concluída");
+    }
+
+    static double CalcularParcela(double total, int parcelas)
+    {
+        return total / parcelas;
+    }
+}

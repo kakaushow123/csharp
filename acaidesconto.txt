@@ -1,0 +1,28 @@
+using System;
+
+class Exercicio09
+{
+    const double P = 13.50, M = 15.00, G = 17.50;
+
+    static void Main()
+    {
+        Console.Write("Qtd pequeno: ");
+        int qp = int.Parse(Console.ReadLine());
+        Console.Write("Qtd médio: ");
+        int qm = int.Parse(Console.ReadLine());
+        Console.Write("Qtd grande: ");
+        int qg = int.Parse(Console.ReadLine());
+        Console.Write("Desconto (%): ");
+        double desconto = double.Parse(Console.ReadLine());
+
+        double total = CalcularTotal(qp, qm, qg, desconto);
+        Console.WriteLine($"Total à pagar é R$ {total}");
+    }
+
+    static double CalcularTotal(int pequeno, int medio, int grande, double desconto)
+    {
+        double total = pequeno * P + medio * M + grande * G;
+        total -= total * (desconto / 100);
+        return total;
+    }
+}

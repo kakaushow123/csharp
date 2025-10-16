@@ -1,0 +1,18 @@
+using System;
+
+class Exercicio03
+{
+    static void Main()
+    {
+        Console.Write("Digite o valor em kilos: ");
+        double kg = double.Parse(Console.ReadLine());
+
+        double gramas = ConverterKgParaGramas(kg);
+        Console.WriteLine(gramas);
+    }
+
+    static double ConverterKgParaGramas(double kg)
+    {
+        return kg * 1000;
+    }
+}

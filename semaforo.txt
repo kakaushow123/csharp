@@ -1,0 +1,9 @@
+using System;
+
+class Program {
+    static void Main() {
+        string cor = Console.ReadLine();
+        bool podeAtravessar = cor.Trim().Equals("Verde", StringComparison.OrdinalIgnoreCase);
+        Console.WriteLine($"Pode atravessar? {podeAtravessar.ToString().ToLower()}");
+    }
+}

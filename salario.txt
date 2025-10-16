@@ -1,0 +1,22 @@
+using System;
+
+class Exercicio10
+{
+    static void Main()
+    {
+        Console.Write("Salário base: ");
+        double salario = double.Parse(Console.ReadLine());
+        Console.Write("Bônus (%): ");
+        double bonus = double.Parse(Console.ReadLine());
+        Console.Write("Descontos (R$): ");
+        double descontos = double.Parse(Console.ReadLine());
+
+        double salarioLiquido = CalcularSalarioLiquido(salario, bonus, descontos);
+        Console.WriteLine($"Seu salário líquido é de R$ {salarioLiquido}");
+    }
+
+    static double CalcularSalarioLiquido(double salario, double bonus, double descontos)
+    {
+        return salario + (salario * bonus / 100) - descontos;
+    }
+}
